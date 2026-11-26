@@ -1,0 +1,2983 @@
+{
+  "fingerprint": "946c291e449f3cd74d77e1d88dda79703913fa3e8b8dbe7b73f7d0e184b533ac",
+  "systems": {
+    "multi_agent": [
+      {
+        "spec_id": "09-10",
+        "seconds": 115.34185919999982,
+        "report": {
+          "overall": "INCONCLUSIVE",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "supply_voltage",
+              "value": 6.36,
+              "unit": "V",
+              "operating_conditions": {
+                "temperature": 25.0,
+                "limiting_mode": "recommended maximum",
+                "Tamb": 25.0
+              },
+              "part_number": "SN74HC00",
+              "figure_type_needed": "electrical_characteristics",
+              "source_page": "data/pages/SN74HC00_page_9.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": false,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "recommended operating conditions supply voltage VCC maximum",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 6.36,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The provided image contains the 'Detailed Description' section (Sections 8.1 through 8.5) of the datasheet. It does not contain the 'Recommended Operating Conditions' table or the 'Electrical Characteristics' table where the rated maximum supply voltage (VCC) would be listed. The text mentions these tables but does not display the data.",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 9,
+              "score": 14.548258700162446,
+              "verification_reason": "The provided image contains the 'Detailed Description' section (Sections 8.1 through 8.5) of the datasheet. It does not contain the 'Recommended Operating Conditions' table or the 'Electrical Characteristics' table where the rated maximum supply voltage (VCC) would be listed. The text mentions these tables but does not display the data.",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "violations": [],
+          "unresolvable": [
+            {
+              "id": "1",
+              "parameter": "supply_voltage",
+              "value": 6.36,
+              "unit": "V",
+              "operating_conditions": {
+                "temperature": 25.0,
+                "limiting_mode": "recommended maximum",
+                "Tamb": 25.0
+              },
+              "part_number": "SN74HC00",
+              "figure_type_needed": "electrical_characteristics",
+              "source_page": "data/pages/SN74HC00_page_9.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": false,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "recommended operating conditions supply voltage VCC maximum",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 6.36,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The provided image contains the 'Detailed Description' section (Sections 8.1 through 8.5) of the datasheet. It does not contain the 'Recommended Operating Conditions' table or the 'Electrical Characteristics' table where the rated maximum supply voltage (VCC) would be listed. The text mentions these tables but does not display the data.",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 9,
+              "score": 14.548258700162446,
+              "verification_reason": "The provided image contains the 'Detailed Description' section (Sections 8.1 through 8.5) of the datasheet. It does not contain the 'Recommended Operating Conditions' table or the 'Electrical Characteristics' table where the rated maximum supply voltage (VCC) would be listed. The text mentions these tables but does not display the data.",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "design_margins": {},
+          "derived_quantities": {},
+          "verification_events": [
+            {
+              "constraint_id": "1",
+              "page_number": 4,
+              "perturbation": "not_attempted",
+              "verified": false,
+              "reason": "Independent evidence was located in a different page region.",
+              "fixed_rating": "unreadable"
+            },
+            {
+              "constraint_id": "1",
+              "page_number": 9,
+              "perturbation": "not_attempted",
+              "verified": false,
+              "reason": "The provided image contains the 'Detailed Description' section (Sections 8.1 through 8.5) of the datasheet. It does not contain the 'Recommended Operating Conditions' table or the 'Electrical Characteristics' table where the rated maximum supply voltage (VCC) would be listed. The text mentions these tables but does not display the data."
+            }
+          ],
+          "issues": [],
+          "iterations": 1,
+          "derating_factor": 0.8,
+          "mode": "Live Groq",
+          "audit_id": "7ab88e713f8443579ed6f1d1ba02a051",
+          "usage": {
+            "prompt_tokens": 9690,
+            "completion_tokens": 733,
+            "total_tokens": 10423,
+            "api_calls": 13,
+            "responses_with_usage": 5
+          }
+        }
+      },
+      {
+        "spec_id": "06-13",
+        "seconds": 56.50367340000048,
+        "report": {
+          "overall": "FAIL",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "collector_emitter_voltage",
+              "value": 39.0,
+              "unit": "V",
+              "operating_conditions": {
+                "base_state": "open",
+                "temperature": 25.0,
+                "Tamb": 25.0
+              },
+              "part_number": "BC547",
+              "figure_type_needed": "electrical_characteristics",
+              "source_page": "data/pages/BC547_page_1.png",
+              "extracted_limit": 45.0,
+              "confidence": 1.0,
+              "verified": true,
+              "verdict": "fail",
+              "comparison": "max",
+              "search_query": "BC547 collector emitter voltage electrical characteristics guaranteed limits and absolute maximum ratings",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 39.0,
+              "design_margin": 0.13333333333333333,
+              "policy_bound": 36.0,
+              "reading_description": "From the 'ABSOLUTE MAXIMUM RATINGS' table, the row for 'Collector-Emitter Voltage' (Symbol V_CEO) lists a value of 45 for the device BC547.",
+              "figure_label": "ABSOLUTE MAXIMUM RATINGS",
+              "figure_bbox": [
+                0.08,
+                0.33,
+                0.5,
+                0.36
+              ],
+              "page_number": 1,
+              "score": 13.035569032144391,
+              "verification_reason": "Independent readings are physically consistent.",
+              "suggested_fix": "Adjust collector emitter voltage to at most 36 V under the stated conditions."
+            }
+          ],
+          "violations": [
+            {
+              "id": "1",
+              "parameter": "collector_emitter_voltage",
+              "value": 39.0,
+              "unit": "V",
+              "operating_conditions": {
+                "base_state": "open",
+                "temperature": 25.0,
+                "Tamb": 25.0
+              },
+              "part_number": "BC547",
+              "figure_type_needed": "electrical_characteristics",
+              "source_page": "data/pages/BC547_page_1.png",
+              "extracted_limit": 45.0,
+              "confidence": 1.0,
+              "verified": true,
+              "verdict": "fail",
+              "comparison": "max",
+              "search_query": "BC547 collector emitter voltage electrical characteristics guaranteed limits and absolute maximum ratings",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 39.0,
+              "design_margin": 0.13333333333333333,
+              "policy_bound": 36.0,
+              "reading_description": "From the 'ABSOLUTE MAXIMUM RATINGS' table, the row for 'Collector-Emitter Voltage' (Symbol V_CEO) lists a value of 45 for the device BC547.",
+              "figure_label": "ABSOLUTE MAXIMUM RATINGS",
+              "figure_bbox": [
+                0.08,
+                0.33,
+                0.5,
+                0.36
+              ],
+              "page_number": 1,
+              "score": 13.035569032144391,
+              "verification_reason": "Independent readings are physically consistent.",
+              "suggested_fix": "Adjust collector emitter voltage to at most 36 V under the stated conditions."
+            }
+          ],
+          "unresolvable": [],
+          "design_margins": {
+            "1": 0.13333333333333333
+          },
+          "derived_quantities": {},
+          "verification_events": [
+            {
+              "constraint_id": "1",
+              "page_number": 1,
+              "perturbation": "not_attempted",
+              "verified": true,
+              "reason": "Independent readings are physically consistent.",
+              "fixed_rating": "passed",
+              "axis": null,
+              "points": [
+                {
+                  "base_state": "open",
+                  "temperature": 25.0,
+                  "Tamb": 25.0
+                }
+              ],
+              "neighbor_values": [
+                45.0
+              ]
+            }
+          ],
+          "issues": [],
+          "iterations": 0,
+          "derating_factor": 0.8,
+          "mode": "Live Groq",
+          "audit_id": "1dddd31b7bbe4d5e8fad6bd0a52c566c",
+          "usage": {
+            "prompt_tokens": 5078,
+            "completion_tokens": 454,
+            "total_tokens": 5532,
+            "api_calls": 7,
+            "responses_with_usage": 3
+          }
+        }
+      },
+      {
+        "spec_id": "07-06",
+        "seconds": 60.60208160000002,
+        "report": {
+          "overall": "PASS",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "supply_voltage",
+              "value": 14.52,
+              "unit": "V",
+              "operating_conditions": {
+                "temperature": 25.0,
+                "supply_mode": "symmetric",
+                "limiting_mode": "recommended maximum",
+                "Tamb": 25.0
+              },
+              "part_number": "LM741",
+              "figure_type_needed": "electrical_characteristics",
+              "source_page": "data/pages/LM741_page_4.png",
+              "extracted_limit": 22.0,
+              "confidence": 1.0,
+              "verified": true,
+              "verdict": "pass",
+              "comparison": "max",
+              "search_query": "recommended operating conditions supply voltage VCC maximum",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 14.52,
+              "design_margin": 0.34,
+              "policy_bound": 17.6,
+              "reading_description": "From the 'Recommended Operating Conditions' table (Section 6.3), the MAX value for 'Supply voltage (VDD-GND)' for LM741 and LM741A is ±22 V. The limiting mode is 'recommended maximum' and supply mode is 'symmetric', so the per-rail magnitude is 22 V.",
+              "figure_label": "Table 6. Recommended Operating Conditions",
+              "figure_bbox": [
+                0.15,
+                0.68,
+                0.95,
+                0.72
+              ],
+              "page_number": 4,
+              "score": 11.264771292014592,
+              "verification_reason": "Independent readings are physically consistent."
+            }
+          ],
+          "violations": [],
+          "unresolvable": [],
+          "design_margins": {
+            "1": 0.34
+          },
+          "derived_quantities": {},
+          "verification_events": [
+            {
+              "constraint_id": "1",
+              "page_number": 4,
+              "perturbation": "not_attempted",
+              "verified": true,
+              "reason": "Independent readings are physically consistent.",
+              "fixed_rating": "passed",
+              "axis": null,
+              "points": [
+                {
+                  "temperature": 25.0,
+                  "supply_mode": "symmetric",
+                  "limiting_mode": "recommended maximum",
+                  "Tamb": 25.0
+                }
+              ],
+              "neighbor_values": [
+                22.0
+              ]
+            }
+          ],
+          "issues": [],
+          "iterations": 0,
+          "derating_factor": 0.8,
+          "mode": "Live Groq",
+          "audit_id": "624425a5f62d40ef96534942ca723794",
+          "usage": {
+            "prompt_tokens": 5097,
+            "completion_tokens": 509,
+            "total_tokens": 5606,
+            "api_calls": 7,
+            "responses_with_usage": 3
+          }
+        }
+      },
+      {
+        "spec_id": "04-15",
+        "seconds": 109.46735650000119,
+        "report": {
+          "overall": "INCONCLUSIVE",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "max_power",
+              "value": 58.3,
+              "unit": "W",
+              "operating_conditions": {
+                "Vds": 10.0,
+                "Tamb": 25.0,
+                "mode": "pulsed"
+              },
+              "part_number": "IRF540N",
+              "figure_type_needed": "safe_operating_area",
+              "source_page": "data/pages/IRF540N_page_7.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": false,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "IRF540N max power safe operating area power dissipation current voltage pulse width",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [],
+              "design_value": 58.3,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The provided image contains Figure 14 (Peak Diode Recovery dv/dt Test Circuit) and does not contain a Safe Operating Area (SOA) graph or a table with maximum power ratings. Therefore, the requested quantity cannot be read from the evidence.",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 7,
+              "score": 3.620803420725983,
+              "verification_reason": "The provided image contains Figure 14 (Peak Diode Recovery dv/dt Test Circuit) and does not contain a Safe Operating Area (SOA) graph or a table with maximum power ratings. Therefore, the requested quantity cannot be read from the evidence.",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "violations": [],
+          "unresolvable": [
+            {
+              "id": "1",
+              "parameter": "max_power",
+              "value": 58.3,
+              "unit": "W",
+              "operating_conditions": {
+                "Vds": 10.0,
+                "Tamb": 25.0,
+                "mode": "pulsed"
+              },
+              "part_number": "IRF540N",
+              "figure_type_needed": "safe_operating_area",
+              "source_page": "data/pages/IRF540N_page_7.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": false,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "IRF540N max power safe operating area power dissipation current voltage pulse width",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [],
+              "design_value": 58.3,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The provided image contains Figure 14 (Peak Diode Recovery dv/dt Test Circuit) and does not contain a Safe Operating Area (SOA) graph or a table with maximum power ratings. Therefore, the requested quantity cannot be read from the evidence.",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 7,
+              "score": 3.620803420725983,
+              "verification_reason": "The provided image contains Figure 14 (Peak Diode Recovery dv/dt Test Circuit) and does not contain a Safe Operating Area (SOA) graph or a table with maximum power ratings. Therefore, the requested quantity cannot be read from the evidence.",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "design_margins": {},
+          "derived_quantities": {},
+          "verification_events": [
+            {
+              "constraint_id": "1",
+              "page_number": 4,
+              "perturbation": "not_attempted",
+              "verified": false,
+              "reason": "The requested operating condition 'pulsed' is ambiguous. The Safe Operating Area graph (Fig. 8) provides specific curves for '10msec', '100usec', and '1msec', but does not define a generic 'pulsed' curve or a single maximum bound applicable to all pulse durations. Without a specific pulse duration, the maximum power cannot be determined from the provided evidence."
+            },
+            {
+              "constraint_id": "1",
+              "page_number": 7,
+              "perturbation": "not_attempted",
+              "verified": false,
+              "reason": "The provided image contains Figure 14 (Peak Diode Recovery dv/dt Test Circuit) and does not contain a Safe Operating Area (SOA) graph or a table with maximum power ratings. Therefore, the requested quantity cannot be read from the evidence."
+            }
+          ],
+          "issues": [],
+          "iterations": 1,
+          "derating_factor": 0.8,
+          "mode": "Live Groq",
+          "audit_id": "ce251e94eaed4fe1ab0844b4947092e8",
+          "usage": {
+            "prompt_tokens": 9676,
+            "completion_tokens": 1029,
+            "total_tokens": 10705,
+            "api_calls": 13,
+            "responses_with_usage": 5
+          }
+        }
+      },
+      {
+        "spec_id": "06-06",
+        "seconds": 6.595220400000471,
+        "report": {
+          "overall": "PASS",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "collector_emitter_voltage",
+              "value": 29.7,
+              "unit": "V",
+              "operating_conditions": {
+                "base": "open",
+                "temperature": 25.0,
+                "Tamb": 25.0
+              },
+              "part_number": "BC547",
+              "figure_type_needed": "electrical_characteristics",
+              "source_page": "data/pages/BC547_page_1.png",
+              "extracted_limit": 45.0,
+              "confidence": 1.0,
+              "verified": true,
+              "verdict": "pass",
+              "comparison": "max",
+              "search_query": "BC547 collector emitter voltage electrical characteristics guaranteed limits and absolute maximum ratings",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 29.7,
+              "design_margin": 0.34,
+              "policy_bound": 36.0,
+              "reading_description": "From the 'ABSOLUTE MAXIMUM RATINGS' table, the row for 'Collector-Emitter Voltage' (Symbol V_CEO) lists the value 45 for the device BC547 / BC550. The unit is V.",
+              "figure_label": "ABSOLUTE MAXIMUM RATINGS",
+              "figure_bbox": [
+                0.05,
+                0.33,
+                0.48,
+                0.36
+              ],
+              "page_number": 1,
+              "score": 13.035569032144391,
+              "verification_reason": "Independent readings are physically consistent."
+            }
+          ],
+          "violations": [],
+          "unresolvable": [],
+          "design_margins": {
+            "1": 0.34
+          },
+          "derived_quantities": {},
+          "verification_events": [
+            {
+              "constraint_id": "1",
+              "page_number": 1,
+              "perturbation": "not_attempted",
+              "verified": true,
+              "reason": "Independent readings are physically consistent.",
+              "fixed_rating": "passed",
+              "axis": null,
+              "points": [
+                {
+                  "base": "open",
+                  "temperature": 25.0,
+                  "Tamb": 25.0
+                }
+              ],
+              "neighbor_values": [
+                45.0
+              ]
+            }
+          ],
+          "issues": [],
+          "iterations": 0,
+          "derating_factor": 0.8,
+          "mode": "Live Groq",
+          "audit_id": "71adc1efb72141fd89741a9daf53e888",
+          "usage": {
+            "prompt_tokens": 5078,
+            "completion_tokens": 469,
+            "total_tokens": 5547,
+            "api_calls": 4,
+            "responses_with_usage": 3
+          }
+        }
+      },
+      {
+        "spec_id": "08-15",
+        "seconds": 112.25823769999988,
+        "report": {
+          "overall": "INCONCLUSIVE",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "supply_voltage",
+              "value": null,
+              "unit": "V",
+              "operating_conditions": {
+                "pulse_duration": 1e-08,
+                "temperature": 25.0,
+                "evidence_preference": "figure",
+                "Tamb": 25.0
+              },
+              "part_number": "LM358",
+              "figure_type_needed": "line_regulation_curve",
+              "source_page": "data/pages/LM358_page_31.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": false,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "LM358 supply voltage line regulation output voltage supply voltage characteristic limits",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": null,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The provided image contains only the 'Revision History' section of the datasheet. It does not contain the 'line_regulation_curve' figure, the 'Recommended Operating Conditions' table, or the 'Absolute Maximum Ratings' table required to determine the rated max bound for supply_voltage.",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 31,
+              "score": 12.140739760459573,
+              "verification_reason": "The provided image contains only the 'Revision History' section of the datasheet. It does not contain the 'line_regulation_curve' figure, the 'Recommended Operating Conditions' table, or the 'Absolute Maximum Ratings' table required to determine the rated max bound for supply_voltage.",
+              "additional_information": "Provide a numeric design value and its operating conditions."
+            }
+          ],
+          "violations": [],
+          "unresolvable": [
+            {
+              "id": "1",
+              "parameter": "supply_voltage",
+              "value": null,
+              "unit": "V",
+              "operating_conditions": {
+                "pulse_duration": 1e-08,
+                "temperature": 25.0,
+                "evidence_preference": "figure",
+                "Tamb": 25.0
+              },
+              "part_number": "LM358",
+              "figure_type_needed": "line_regulation_curve",
+              "source_page": "data/pages/LM358_page_31.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": false,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "LM358 supply voltage line regulation output voltage supply voltage characteristic limits",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": null,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The provided image contains only the 'Revision History' section of the datasheet. It does not contain the 'line_regulation_curve' figure, the 'Recommended Operating Conditions' table, or the 'Absolute Maximum Ratings' table required to determine the rated max bound for supply_voltage.",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 31,
+              "score": 12.140739760459573,
+              "verification_reason": "The provided image contains only the 'Revision History' section of the datasheet. It does not contain the 'line_regulation_curve' figure, the 'Recommended Operating Conditions' table, or the 'Absolute Maximum Ratings' table required to determine the rated max bound for supply_voltage.",
+              "additional_information": "Provide a numeric design value and its operating conditions."
+            }
+          ],
+          "design_margins": {},
+          "derived_quantities": {},
+          "verification_events": [
+            {
+              "constraint_id": "1",
+              "page_number": 25,
+              "perturbation": "not_attempted",
+              "verified": false,
+              "reason": "The provided image contains the 'Detailed Description' and 'Functional Block Diagram' sections (page 25) but does not contain the 'Recommended Operating Conditions' table or any figure showing the rated maximum supply voltage. The text mentions a 'wide range of voltages' but provides no specific numerical limit."
+            },
+            {
+              "constraint_id": "1",
+              "page_number": 31,
+              "perturbation": "not_attempted",
+              "verified": false,
+              "reason": "The provided image contains only the 'Revision History' section of the datasheet. It does not contain the 'line_regulation_curve' figure, the 'Recommended Operating Conditions' table, or the 'Absolute Maximum Ratings' table required to determine the rated max bound for supply_voltage."
+            }
+          ],
+          "issues": [],
+          "iterations": 1,
+          "derating_factor": 0.8,
+          "mode": "Live Groq",
+          "audit_id": "c09d315f70d44e2e8f3def7899fb7117",
+          "usage": {
+            "prompt_tokens": 9693,
+            "completion_tokens": 743,
+            "total_tokens": 10436,
+            "api_calls": 11,
+            "responses_with_usage": 5
+          }
+        }
+      },
+      {
+        "spec_id": "10-01",
+        "seconds": 107.02334180000071,
+        "report": {
+          "overall": "INCONCLUSIVE",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "propagation_delay",
+              "value": 9.000000000000001e-09,
+              "unit": "s",
+              "operating_conditions": {
+                "Vcc": 4.5,
+                "temperature": 25.0,
+                "load_capacitance": 5e-11,
+                "Tamb": 25.0
+              },
+              "part_number": "SN74HC00",
+              "figure_type_needed": "timing_diagram",
+              "source_page": "data/pages/SN74HC00_page_13.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": false,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "SN74HC00 propagation delay timing diagram switching characteristics propagation delay maximum",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 9.000000000000001e-09,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The provided image contains 'Figure 9-2. Application Timing Diagram' and '9.2.2 Detailed Design Procedure'. The figure is a qualitative timing diagram showing signal transitions (A, B, O) without numerical axes or specific propagation delay values. There is no table or graph on this page providing a rated maximum propagation delay (tpd) in seconds.",
+              "figure_label": "Figure 9-2. Application Timing Diagram",
+              "figure_bbox": null,
+              "page_number": 13,
+              "score": 11.570828739495182,
+              "verification_reason": "The provided image contains 'Figure 9-2. Application Timing Diagram' and '9.2.2 Detailed Design Procedure'. The figure is a qualitative timing diagram showing signal transitions (A, B, O) without numerical axes or specific propagation delay values. There is no table or graph on this page providing a rated maximum propagation delay (tpd) in seconds.",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "violations": [],
+          "unresolvable": [
+            {
+              "id": "1",
+              "parameter": "propagation_delay",
+              "value": 9.000000000000001e-09,
+              "unit": "s",
+              "operating_conditions": {
+                "Vcc": 4.5,
+                "temperature": 25.0,
+                "load_capacitance": 5e-11,
+                "Tamb": 25.0
+              },
+              "part_number": "SN74HC00",
+              "figure_type_needed": "timing_diagram",
+              "source_page": "data/pages/SN74HC00_page_13.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": false,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "SN74HC00 propagation delay timing diagram switching characteristics propagation delay maximum",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 9.000000000000001e-09,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The provided image contains 'Figure 9-2. Application Timing Diagram' and '9.2.2 Detailed Design Procedure'. The figure is a qualitative timing diagram showing signal transitions (A, B, O) without numerical axes or specific propagation delay values. There is no table or graph on this page providing a rated maximum propagation delay (tpd) in seconds.",
+              "figure_label": "Figure 9-2. Application Timing Diagram",
+              "figure_bbox": null,
+              "page_number": 13,
+              "score": 11.570828739495182,
+              "verification_reason": "The provided image contains 'Figure 9-2. Application Timing Diagram' and '9.2.2 Detailed Design Procedure'. The figure is a qualitative timing diagram showing signal transitions (A, B, O) without numerical axes or specific propagation delay values. There is no table or graph on this page providing a rated maximum propagation delay (tpd) in seconds.",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "design_margins": {},
+          "derived_quantities": {},
+          "verification_events": [
+            {
+              "constraint_id": "1",
+              "page_number": 2,
+              "perturbation": "not_attempted",
+              "verified": false,
+              "reason": "The provided image contains only the Table of Contents and Revision History for the SN74HC00 datasheet. It does not contain the specific timing diagrams, switching characteristics tables, or figures required to read the propagation delay."
+            },
+            {
+              "constraint_id": "1",
+              "page_number": 13,
+              "perturbation": "not_attempted",
+              "verified": false,
+              "reason": "The provided image contains 'Figure 9-2. Application Timing Diagram' and '9.2.2 Detailed Design Procedure'. The figure is a qualitative timing diagram showing signal transitions (A, B, O) without numerical axes or specific propagation delay values. There is no table or graph on this page providing a rated maximum propagation delay (tpd) in seconds."
+            }
+          ],
+          "issues": [],
+          "iterations": 1,
+          "derating_factor": 0.8,
+          "mode": "Live Groq",
+          "audit_id": "9a22a2784e2f4d5a819b5f4a50a52016",
+          "usage": {
+            "prompt_tokens": 9731,
+            "completion_tokens": 1000,
+            "total_tokens": 10731,
+            "api_calls": 11,
+            "responses_with_usage": 5
+          }
+        }
+      },
+      {
+        "spec_id": "04-06",
+        "seconds": 125.4144264000006,
+        "report": {
+          "overall": "INCONCLUSIVE",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "max_power",
+              "value": 72.6,
+              "unit": "W",
+              "operating_conditions": {
+                "Vds": 10.0,
+                "pulse_duration": 0.01,
+                "Tamb": 25.0,
+                "evidence_preference": "figure"
+              },
+              "part_number": "IRF540N",
+              "figure_type_needed": "safe_operating_area",
+              "source_page": "data/pages/IRF540N_page_9.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": false,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "IRF540N max power safe operating area power dissipation current voltage pulse width",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [],
+              "design_value": 72.6,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The provided image contains the cover page, revision history, trademarks, and legal notices for the IRF540NPbF datasheet. It does not contain the Safe Operating Area (SOA) figure or any tables with maximum power ratings. Therefore, the requested information cannot be extracted from this evidence.",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 9,
+              "score": 1.486134409018889,
+              "verification_reason": "The provided image contains the cover page, revision history, trademarks, and legal notices for the IRF540NPbF datasheet. It does not contain the Safe Operating Area (SOA) figure or any tables with maximum power ratings. Therefore, the requested information cannot be extracted from this evidence.",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "violations": [],
+          "unresolvable": [
+            {
+              "id": "1",
+              "parameter": "max_power",
+              "value": 72.6,
+              "unit": "W",
+              "operating_conditions": {
+                "Vds": 10.0,
+                "pulse_duration": 0.01,
+                "Tamb": 25.0,
+                "evidence_preference": "figure"
+              },
+              "part_number": "IRF540N",
+              "figure_type_needed": "safe_operating_area",
+              "source_page": "data/pages/IRF540N_page_9.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": false,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "IRF540N max power safe operating area power dissipation current voltage pulse width",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [],
+              "design_value": 72.6,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The provided image contains the cover page, revision history, trademarks, and legal notices for the IRF540NPbF datasheet. It does not contain the Safe Operating Area (SOA) figure or any tables with maximum power ratings. Therefore, the requested information cannot be extracted from this evidence.",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 9,
+              "score": 1.486134409018889,
+              "verification_reason": "The provided image contains the cover page, revision history, trademarks, and legal notices for the IRF540NPbF datasheet. It does not contain the Safe Operating Area (SOA) figure or any tables with maximum power ratings. Therefore, the requested information cannot be extracted from this evidence.",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "design_margins": {},
+          "derived_quantities": {},
+          "verification_events": [
+            {
+              "constraint_id": "1",
+              "page_number": 4,
+              "perturbation": "unreadable",
+              "verified": false,
+              "reason": "The same evidence could not be independently read at all required operating points."
+            },
+            {
+              "constraint_id": "1",
+              "page_number": 2,
+              "perturbation": "not_attempted",
+              "verified": false,
+              "reason": "The provided image contains only the electrical characteristics tables (Static, Dynamic, Diode) for the IRF540NPbF. The Safe Operating Area (SOA) graph, which is required to determine the maximum power dissipation at specific Vds and pulse duration conditions, is not present in the image."
+            },
+            {
+              "constraint_id": "1",
+              "page_number": 9,
+              "perturbation": "not_attempted",
+              "verified": false,
+              "reason": "The provided image contains the cover page, revision history, trademarks, and legal notices for the IRF540NPbF datasheet. It does not contain the Safe Operating Area (SOA) figure or any tables with maximum power ratings. Therefore, the requested information cannot be extracted from this evidence."
+            }
+          ],
+          "issues": [],
+          "iterations": 1,
+          "derating_factor": 0.8,
+          "mode": "Live Groq",
+          "audit_id": "a55e99744ad24067ade8be733a5b3ea0",
+          "usage": {
+            "prompt_tokens": 14419,
+            "completion_tokens": 1275,
+            "total_tokens": 15694,
+            "api_calls": 13,
+            "responses_with_usage": 7
+          }
+        }
+      },
+      {
+        "spec_id": "07-11",
+        "seconds": 53.46591780000017,
+        "report": {
+          "overall": "FAIL",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "supply_voltage",
+              "value": 24.64,
+              "unit": "V",
+              "operating_conditions": {
+                "temperature": 25.0,
+                "supply_mode": "symmetric",
+                "limiting_mode": "recommended maximum",
+                "Tamb": 25.0
+              },
+              "part_number": "LM741",
+              "figure_type_needed": "electrical_characteristics",
+              "source_page": "data/pages/LM741_page_4.png",
+              "extracted_limit": 22.0,
+              "confidence": 1.0,
+              "verified": true,
+              "verdict": "fail",
+              "comparison": "max",
+              "search_query": "recommended operating conditions supply voltage VCC maximum",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 24.64,
+              "design_margin": -0.12000000000000002,
+              "policy_bound": 17.6,
+              "reading_description": "From the 'Recommended Operating Conditions' table (Section 6.3), the MAX value for 'Supply voltage (VDD-GND)' for LM741 and LM741A is ±22 V. The limiting mode is 'recommended maximum' and supply mode is 'symmetric', so the per-rail magnitude is 22 V.",
+              "figure_label": "Table 6. Recommended Operating Conditions",
+              "figure_bbox": [
+                0.15,
+                0.68,
+                0.95,
+                0.72
+              ],
+              "page_number": 4,
+              "score": 11.264771292014592,
+              "verification_reason": "Independent readings are physically consistent.",
+              "suggested_fix": "Adjust supply voltage to at most 17.6 V under the stated conditions."
+            }
+          ],
+          "violations": [
+            {
+              "id": "1",
+              "parameter": "supply_voltage",
+              "value": 24.64,
+              "unit": "V",
+              "operating_conditions": {
+                "temperature": 25.0,
+                "supply_mode": "symmetric",
+                "limiting_mode": "recommended maximum",
+                "Tamb": 25.0
+              },
+              "part_number": "LM741",
+              "figure_type_needed": "electrical_characteristics",
+              "source_page": "data/pages/LM741_page_4.png",
+              "extracted_limit": 22.0,
+              "confidence": 1.0,
+              "verified": true,
+              "verdict": "fail",
+              "comparison": "max",
+              "search_query": "recommended operating conditions supply voltage VCC maximum",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 24.64,
+              "design_margin": -0.12000000000000002,
+              "policy_bound": 17.6,
+              "reading_description": "From the 'Recommended Operating Conditions' table (Section 6.3), the MAX value for 'Supply voltage (VDD-GND)' for LM741 and LM741A is ±22 V. The limiting mode is 'recommended maximum' and supply mode is 'symmetric', so the per-rail magnitude is 22 V.",
+              "figure_label": "Table 6. Recommended Operating Conditions",
+              "figure_bbox": [
+                0.15,
+                0.68,
+                0.95,
+                0.72
+              ],
+              "page_number": 4,
+              "score": 11.264771292014592,
+              "verification_reason": "Independent readings are physically consistent.",
+              "suggested_fix": "Adjust supply voltage to at most 17.6 V under the stated conditions."
+            }
+          ],
+          "unresolvable": [],
+          "design_margins": {
+            "1": -0.12000000000000002
+          },
+          "derived_quantities": {},
+          "verification_events": [
+            {
+              "constraint_id": "1",
+              "page_number": 4,
+              "perturbation": "not_attempted",
+              "verified": true,
+              "reason": "Independent readings are physically consistent.",
+              "fixed_rating": "passed",
+              "axis": null,
+              "points": [
+                {
+                  "temperature": 25.0,
+                  "supply_mode": "symmetric",
+                  "limiting_mode": "recommended maximum",
+                  "Tamb": 25.0
+                }
+              ],
+              "neighbor_values": [
+                22.0
+              ]
+            }
+          ],
+          "issues": [],
+          "iterations": 0,
+          "derating_factor": 0.8,
+          "mode": "Live Groq",
+          "audit_id": "5851759417a44380a93479429249ecf8",
+          "usage": {
+            "prompt_tokens": 5097,
+            "completion_tokens": 509,
+            "total_tokens": 5606,
+            "api_calls": 6,
+            "responses_with_usage": 3
+          }
+        }
+      },
+      {
+        "spec_id": "02-15",
+        "seconds": 100.67531090000011,
+        "report": {
+          "overall": "INCONCLUSIVE",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "max_drain_current",
+              "value": 10.123,
+              "unit": "A",
+              "operating_conditions": {
+                "Tamb": 125.0,
+                "Vgs": 10.0,
+                "evidence_preference": "figure"
+              },
+              "part_number": "IRF540N",
+              "figure_type_needed": "derating_curve",
+              "source_page": "data/pages/IRF540N_page_2.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": false,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "maximum drain current vs case temperature figure",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [],
+              "design_value": 10.123,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The provided image contains only the electrical characteristics tables (Static, Dynamic, Diode) and does not contain the requested derating curve figure or a table specifying maximum drain current at Tamb = 125°C. The datasheet text references 'Fig. 11' for repetitive ratings, but the figure itself is not present in the image.",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 2,
+              "score": 2.226110622622158,
+              "verification_reason": "The provided image contains only the electrical characteristics tables (Static, Dynamic, Diode) and does not contain the requested derating curve figure or a table specifying maximum drain current at Tamb = 125°C. The datasheet text references 'Fig. 11' for repetitive ratings, but the figure itself is not present in the image.",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "violations": [],
+          "unresolvable": [
+            {
+              "id": "1",
+              "parameter": "max_drain_current",
+              "value": 10.123,
+              "unit": "A",
+              "operating_conditions": {
+                "Tamb": 125.0,
+                "Vgs": 10.0,
+                "evidence_preference": "figure"
+              },
+              "part_number": "IRF540N",
+              "figure_type_needed": "derating_curve",
+              "source_page": "data/pages/IRF540N_page_2.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": false,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "maximum drain current vs case temperature figure",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [],
+              "design_value": 10.123,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The provided image contains only the electrical characteristics tables (Static, Dynamic, Diode) and does not contain the requested derating curve figure or a table specifying maximum drain current at Tamb = 125°C. The datasheet text references 'Fig. 11' for repetitive ratings, but the figure itself is not present in the image.",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 2,
+              "score": 2.226110622622158,
+              "verification_reason": "The provided image contains only the electrical characteristics tables (Static, Dynamic, Diode) and does not contain the requested derating curve figure or a table specifying maximum drain current at Tamb = 125°C. The datasheet text references 'Fig. 11' for repetitive ratings, but the figure itself is not present in the image.",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "design_margins": {},
+          "derived_quantities": {},
+          "verification_events": [
+            {
+              "constraint_id": "1",
+              "page_number": 1,
+              "perturbation": "not_attempted",
+              "verified": false,
+              "reason": "The requested derating curve figure is not present in the provided image. The 'Absolute Maximum Rating' table lists a maximum continuous drain current of 23 A at Tc = 100°C, but the requested condition is Tamb = 125°C. Without the derating curve or specific thermal resistance data for the exact ambient condition to calculate the derated value, the specific maximum drain current at Tamb = 125°C cannot be determined from the available evidence."
+            },
+            {
+              "constraint_id": "1",
+              "page_number": 2,
+              "perturbation": "not_attempted",
+              "verified": false,
+              "reason": "The provided image contains only the electrical characteristics tables (Static, Dynamic, Diode) and does not contain the requested derating curve figure or a table specifying maximum drain current at Tamb = 125°C. The datasheet text references 'Fig. 11' for repetitive ratings, but the figure itself is not present in the image."
+            }
+          ],
+          "issues": [],
+          "iterations": 1,
+          "derating_factor": 0.8,
+          "mode": "Live Groq",
+          "audit_id": "d97f4bf0a50f403faffdd7fcd6a4d20e",
+          "usage": {
+            "prompt_tokens": 9689,
+            "completion_tokens": 799,
+            "total_tokens": 10488,
+            "api_calls": 10,
+            "responses_with_usage": 5
+          }
+        }
+      }
+    ],
+    "text_only_rag": [
+      {
+        "spec_id": "09-10",
+        "seconds": 26.15327360000083,
+        "report": {
+          "overall": "FAIL",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "supply_voltage",
+              "value": 6.36,
+              "unit": "V",
+              "operating_conditions": {
+                "temperature": 25.0,
+                "limiting_mode": "recommended maximum",
+                "Tamb": 25.0
+              },
+              "part_number": "SN74HC00",
+              "figure_type_needed": "",
+              "source_page": null,
+              "extracted_limit": 6.0,
+              "confidence": null,
+              "verified": null,
+              "verdict": "fail",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 6.36,
+              "design_margin": -0.06000000000000005,
+              "policy_bound": 4.800000000000001,
+              "reading_description": "In section 6.3 Recommended Operating Conditions, the MAX value for VCC Supply voltage is listed as 6 V.",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 4,
+              "score": null,
+              "verification_reason": "",
+              "suggested_fix": "Adjust supply voltage to at most 4.8 V under the stated conditions."
+            }
+          ],
+          "violations": [
+            {
+              "id": "1",
+              "parameter": "supply_voltage",
+              "value": 6.36,
+              "unit": "V",
+              "operating_conditions": {
+                "temperature": 25.0,
+                "limiting_mode": "recommended maximum",
+                "Tamb": 25.0
+              },
+              "part_number": "SN74HC00",
+              "figure_type_needed": "",
+              "source_page": null,
+              "extracted_limit": 6.0,
+              "confidence": null,
+              "verified": null,
+              "verdict": "fail",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 6.36,
+              "design_margin": -0.06000000000000005,
+              "policy_bound": 4.800000000000001,
+              "reading_description": "In section 6.3 Recommended Operating Conditions, the MAX value for VCC Supply voltage is listed as 6 V.",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 4,
+              "score": null,
+              "verification_reason": "",
+              "suggested_fix": "Adjust supply voltage to at most 4.8 V under the stated conditions."
+            }
+          ],
+          "unresolvable": [],
+          "design_margins": {
+            "1": -0.06000000000000005
+          },
+          "derived_quantities": {},
+          "verification_events": [],
+          "issues": [],
+          "iterations": 0,
+          "derating_factor": 0.8,
+          "usage": {
+            "prompt_tokens": 2310,
+            "completion_tokens": 199,
+            "total_tokens": 2509,
+            "api_calls": 4,
+            "responses_with_usage": 2
+          }
+        }
+      },
+      {
+        "spec_id": "06-13",
+        "seconds": 18.09914519999984,
+        "report": {
+          "overall": "FAIL",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "collector_emitter_voltage",
+              "value": 39.0,
+              "unit": "V",
+              "operating_conditions": {
+                "base_state": "open",
+                "temperature": 25.0,
+                "Tamb": 25.0
+              },
+              "part_number": "BC547",
+              "figure_type_needed": "",
+              "source_page": null,
+              "extracted_limit": 45.0,
+              "confidence": null,
+              "verified": null,
+              "verdict": "fail",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 39.0,
+              "design_margin": 0.13333333333333333,
+              "policy_bound": 36.0,
+              "reading_description": "Collector-Emitter Voltage BC547 / BC550 VCEO 45 V",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 1,
+              "score": null,
+              "verification_reason": "",
+              "suggested_fix": "Adjust collector emitter voltage to at most 36 V under the stated conditions."
+            }
+          ],
+          "violations": [
+            {
+              "id": "1",
+              "parameter": "collector_emitter_voltage",
+              "value": 39.0,
+              "unit": "V",
+              "operating_conditions": {
+                "base_state": "open",
+                "temperature": 25.0,
+                "Tamb": 25.0
+              },
+              "part_number": "BC547",
+              "figure_type_needed": "",
+              "source_page": null,
+              "extracted_limit": 45.0,
+              "confidence": null,
+              "verified": null,
+              "verdict": "fail",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 39.0,
+              "design_margin": 0.13333333333333333,
+              "policy_bound": 36.0,
+              "reading_description": "Collector-Emitter Voltage BC547 / BC550 VCEO 45 V",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 1,
+              "score": null,
+              "verification_reason": "",
+              "suggested_fix": "Adjust collector emitter voltage to at most 36 V under the stated conditions."
+            }
+          ],
+          "unresolvable": [],
+          "design_margins": {
+            "1": 0.13333333333333333
+          },
+          "derived_quantities": {},
+          "verification_events": [],
+          "issues": [],
+          "iterations": 0,
+          "derating_factor": 0.8,
+          "usage": {
+            "prompt_tokens": 2222,
+            "completion_tokens": 185,
+            "total_tokens": 2407,
+            "api_calls": 4,
+            "responses_with_usage": 2
+          }
+        }
+      },
+      {
+        "spec_id": "07-06",
+        "seconds": 19.862163699999655,
+        "report": {
+          "overall": "PASS",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "supply_voltage",
+              "value": 14.52,
+              "unit": "V",
+              "operating_conditions": {
+                "temperature": 25.0,
+                "supply_mode": "symmetric",
+                "limiting_mode": "recommended maximum",
+                "Tamb": 25.0
+              },
+              "part_number": "LM741",
+              "figure_type_needed": "",
+              "source_page": null,
+              "extracted_limit": 22.0,
+              "confidence": null,
+              "verified": null,
+              "verdict": "pass",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 14.52,
+              "design_margin": 0.34,
+              "policy_bound": 17.6,
+              "reading_description": "In the 'Recommended Operating Conditions' section (Chunk 1), the MAX value for 'Supply voltage (VDD-GND)' for LM741 and LM741A is listed as ±22 V.",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 4,
+              "score": null,
+              "verification_reason": ""
+            }
+          ],
+          "violations": [],
+          "unresolvable": [],
+          "design_margins": {
+            "1": 0.34
+          },
+          "derived_quantities": {},
+          "verification_events": [],
+          "issues": [],
+          "iterations": 0,
+          "derating_factor": 0.8,
+          "usage": {
+            "prompt_tokens": 2776,
+            "completion_tokens": 222,
+            "total_tokens": 2998,
+            "api_calls": 3,
+            "responses_with_usage": 2
+          }
+        }
+      },
+      {
+        "spec_id": "04-15",
+        "seconds": 22.01464880000094,
+        "report": {
+          "overall": "INCONCLUSIVE",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "max_power",
+              "value": 58.3,
+              "unit": "W",
+              "operating_conditions": {
+                "Vds": 10.0,
+                "Tamb": 25.0,
+                "mode": "pulsed"
+              },
+              "part_number": "IRF540N",
+              "figure_type_needed": "",
+              "source_page": null,
+              "extracted_limit": null,
+              "confidence": null,
+              "verified": null,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [],
+              "design_value": 58.3,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": null,
+              "score": null,
+              "verification_reason": "",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "violations": [],
+          "unresolvable": [
+            {
+              "id": "1",
+              "parameter": "max_power",
+              "value": 58.3,
+              "unit": "W",
+              "operating_conditions": {
+                "Vds": 10.0,
+                "Tamb": 25.0,
+                "mode": "pulsed"
+              },
+              "part_number": "IRF540N",
+              "figure_type_needed": "",
+              "source_page": null,
+              "extracted_limit": null,
+              "confidence": null,
+              "verified": null,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [],
+              "design_value": 58.3,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": null,
+              "score": null,
+              "verification_reason": "",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "design_margins": {},
+          "derived_quantities": {},
+          "verification_events": [],
+          "issues": [],
+          "iterations": 0,
+          "derating_factor": 0.8,
+          "usage": {
+            "prompt_tokens": 2259,
+            "completion_tokens": 187,
+            "total_tokens": 2446,
+            "api_calls": 5,
+            "responses_with_usage": 2
+          }
+        }
+      },
+      {
+        "spec_id": "06-06",
+        "seconds": 2.470794899998509,
+        "report": {
+          "overall": "PASS",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "collector_emitter_voltage",
+              "value": 29.7,
+              "unit": "V",
+              "operating_conditions": {
+                "base": "open",
+                "temperature": 25.0,
+                "Tamb": 25.0
+              },
+              "part_number": "BC547",
+              "figure_type_needed": "",
+              "source_page": null,
+              "extracted_limit": 45.0,
+              "confidence": null,
+              "verified": null,
+              "verdict": "pass",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 29.7,
+              "design_margin": 0.34,
+              "policy_bound": 36.0,
+              "reading_description": "Collector-Emitter Voltage BC547 / BC550 VCEO 45 V",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 1,
+              "score": null,
+              "verification_reason": ""
+            }
+          ],
+          "violations": [],
+          "unresolvable": [],
+          "design_margins": {
+            "1": 0.34
+          },
+          "derived_quantities": {},
+          "verification_events": [],
+          "issues": [],
+          "iterations": 0,
+          "derating_factor": 0.8,
+          "usage": {
+            "prompt_tokens": 2223,
+            "completion_tokens": 183,
+            "total_tokens": 2406,
+            "api_calls": 2,
+            "responses_with_usage": 2
+          }
+        }
+      },
+      {
+        "spec_id": "08-15",
+        "seconds": 28.85116729999936,
+        "report": {
+          "overall": "INCONCLUSIVE",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "supply_voltage",
+              "value": null,
+              "unit": "V",
+              "operating_conditions": {
+                "pulse_duration": 1e-08,
+                "temperature": 25.0,
+                "evidence_preference": "figure",
+                "Tamb": 25.0
+              },
+              "part_number": "LM358",
+              "figure_type_needed": "",
+              "source_page": null,
+              "extracted_limit": null,
+              "confidence": null,
+              "verified": null,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": null,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": null,
+              "score": null,
+              "verification_reason": "",
+              "additional_information": "Provide a numeric design value and its operating conditions."
+            }
+          ],
+          "violations": [],
+          "unresolvable": [
+            {
+              "id": "1",
+              "parameter": "supply_voltage",
+              "value": null,
+              "unit": "V",
+              "operating_conditions": {
+                "pulse_duration": 1e-08,
+                "temperature": 25.0,
+                "evidence_preference": "figure",
+                "Tamb": 25.0
+              },
+              "part_number": "LM358",
+              "figure_type_needed": "",
+              "source_page": null,
+              "extracted_limit": null,
+              "confidence": null,
+              "verified": null,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": null,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": null,
+              "score": null,
+              "verification_reason": "",
+              "additional_information": "Provide a numeric design value and its operating conditions."
+            }
+          ],
+          "design_margins": {},
+          "derived_quantities": {},
+          "verification_events": [],
+          "issues": [],
+          "iterations": 0,
+          "derating_factor": 0.8,
+          "usage": {
+            "prompt_tokens": 3109,
+            "completion_tokens": 176,
+            "total_tokens": 3285,
+            "api_calls": 4,
+            "responses_with_usage": 2
+          }
+        }
+      },
+      {
+        "spec_id": "10-01",
+        "seconds": 19.238559800000075,
+        "report": {
+          "overall": "PASS",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "propagation_delay",
+              "value": 9.000000000000001e-09,
+              "unit": "s",
+              "operating_conditions": {
+                "Vcc": 4.5,
+                "temperature": 25.0,
+                "load_capacitance": 5e-11,
+                "Tamb": 25.0
+              },
+              "part_number": "SN74HC00",
+              "figure_type_needed": "",
+              "source_page": null,
+              "extracted_limit": 2.3e-08,
+              "confidence": null,
+              "verified": null,
+              "verdict": "pass",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 9.000000000000001e-09,
+              "design_margin": 0.608695652173913,
+              "policy_bound": 1.8400000000000003e-08,
+              "reading_description": "From section 6.7 Switching Characteristics - Commercial (74xx), for tpd (Propagation delay) at VCC = 4.5 V and Operating free-air temperature (TA) = 25°C, the MAX value is 23 ns.",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 6,
+              "score": null,
+              "verification_reason": ""
+            }
+          ],
+          "violations": [],
+          "unresolvable": [],
+          "design_margins": {
+            "1": 0.608695652173913
+          },
+          "derived_quantities": {},
+          "verification_events": [],
+          "issues": [],
+          "iterations": 0,
+          "derating_factor": 0.8,
+          "usage": {
+            "prompt_tokens": 2327,
+            "completion_tokens": 277,
+            "total_tokens": 2604,
+            "api_calls": 4,
+            "responses_with_usage": 2
+          }
+        }
+      },
+      {
+        "spec_id": "04-06",
+        "seconds": 19.764853900000162,
+        "report": {
+          "overall": "INCONCLUSIVE",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "max_power",
+              "value": 72.6,
+              "unit": "W",
+              "operating_conditions": {
+                "Vds": 10.0,
+                "pulse_duration": 0.01,
+                "Tamb": 25.0,
+                "evidence_preference": "figure"
+              },
+              "part_number": "IRF540N",
+              "figure_type_needed": "",
+              "source_page": null,
+              "extracted_limit": null,
+              "confidence": null,
+              "verified": null,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [],
+              "design_value": 72.6,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": null,
+              "score": null,
+              "verification_reason": "",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "violations": [],
+          "unresolvable": [
+            {
+              "id": "1",
+              "parameter": "max_power",
+              "value": 72.6,
+              "unit": "W",
+              "operating_conditions": {
+                "Vds": 10.0,
+                "pulse_duration": 0.01,
+                "Tamb": 25.0,
+                "evidence_preference": "figure"
+              },
+              "part_number": "IRF540N",
+              "figure_type_needed": "",
+              "source_page": null,
+              "extracted_limit": null,
+              "confidence": null,
+              "verified": null,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [],
+              "design_value": 72.6,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": null,
+              "score": null,
+              "verification_reason": "",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "design_margins": {},
+          "derived_quantities": {},
+          "verification_events": [],
+          "issues": [],
+          "iterations": 0,
+          "derating_factor": 0.8,
+          "usage": {
+            "prompt_tokens": 2269,
+            "completion_tokens": 214,
+            "total_tokens": 2483,
+            "api_calls": 4,
+            "responses_with_usage": 2
+          }
+        }
+      },
+      {
+        "spec_id": "07-11",
+        "seconds": 23.899040400001468,
+        "report": {
+          "overall": "FAIL",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "supply_voltage",
+              "value": 24.64,
+              "unit": "V",
+              "operating_conditions": {
+                "temperature": 25.0,
+                "supply_mode": "symmetric",
+                "limiting_mode": "recommended maximum",
+                "Tamb": 25.0
+              },
+              "part_number": "LM741",
+              "figure_type_needed": "",
+              "source_page": null,
+              "extracted_limit": 22.0,
+              "confidence": null,
+              "verified": null,
+              "verdict": "fail",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 24.64,
+              "design_margin": -0.12000000000000002,
+              "policy_bound": 17.6,
+              "reading_description": "In the 'Recommended Operating Conditions' section (Chunk 1), the MAX value for 'Supply voltage (VDD-GND)' for LM741 and LM741A is listed as ±22 V.",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 4,
+              "score": null,
+              "verification_reason": "",
+              "suggested_fix": "Adjust supply voltage to at most 17.6 V under the stated conditions."
+            }
+          ],
+          "violations": [
+            {
+              "id": "1",
+              "parameter": "supply_voltage",
+              "value": 24.64,
+              "unit": "V",
+              "operating_conditions": {
+                "temperature": 25.0,
+                "supply_mode": "symmetric",
+                "limiting_mode": "recommended maximum",
+                "Tamb": 25.0
+              },
+              "part_number": "LM741",
+              "figure_type_needed": "",
+              "source_page": null,
+              "extracted_limit": 22.0,
+              "confidence": null,
+              "verified": null,
+              "verdict": "fail",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 24.64,
+              "design_margin": -0.12000000000000002,
+              "policy_bound": 17.6,
+              "reading_description": "In the 'Recommended Operating Conditions' section (Chunk 1), the MAX value for 'Supply voltage (VDD-GND)' for LM741 and LM741A is listed as ±22 V.",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 4,
+              "score": null,
+              "verification_reason": "",
+              "suggested_fix": "Adjust supply voltage to at most 17.6 V under the stated conditions."
+            }
+          ],
+          "unresolvable": [],
+          "design_margins": {
+            "1": -0.12000000000000002
+          },
+          "derived_quantities": {},
+          "verification_events": [],
+          "issues": [],
+          "iterations": 0,
+          "derating_factor": 0.8,
+          "usage": {
+            "prompt_tokens": 2776,
+            "completion_tokens": 222,
+            "total_tokens": 2998,
+            "api_calls": 4,
+            "responses_with_usage": 2
+          }
+        }
+      },
+      {
+        "spec_id": "02-15",
+        "seconds": 19.692368300000453,
+        "report": {
+          "overall": "INCONCLUSIVE",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "max_drain_current",
+              "value": 10.123,
+              "unit": "A",
+              "operating_conditions": {
+                "Tamb": 125.0,
+                "Vgs": 10.0,
+                "evidence_preference": "figure"
+              },
+              "part_number": "IRF540N",
+              "figure_type_needed": "",
+              "source_page": null,
+              "extracted_limit": null,
+              "confidence": null,
+              "verified": null,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [],
+              "design_value": 10.123,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": null,
+              "score": null,
+              "verification_reason": "",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "violations": [],
+          "unresolvable": [
+            {
+              "id": "1",
+              "parameter": "max_drain_current",
+              "value": 10.123,
+              "unit": "A",
+              "operating_conditions": {
+                "Tamb": 125.0,
+                "Vgs": 10.0,
+                "evidence_preference": "figure"
+              },
+              "part_number": "IRF540N",
+              "figure_type_needed": "",
+              "source_page": null,
+              "extracted_limit": null,
+              "confidence": null,
+              "verified": null,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [],
+              "design_value": 10.123,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": null,
+              "score": null,
+              "verification_reason": "",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "design_margins": {},
+          "derived_quantities": {},
+          "verification_events": [],
+          "issues": [],
+          "iterations": 0,
+          "derating_factor": 0.8,
+          "usage": {
+            "prompt_tokens": 2267,
+            "completion_tokens": 200,
+            "total_tokens": 2467,
+            "api_calls": 4,
+            "responses_with_usage": 2
+          }
+        }
+      }
+    ],
+    "single_vlm": [
+      {
+        "spec_id": "09-10",
+        "seconds": 24.364517000001797,
+        "report": {
+          "overall": "FAIL",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "supply_voltage",
+              "value": 6.36,
+              "unit": "V",
+              "operating_conditions": {
+                "temperature": 25.0,
+                "limiting_mode": "recommended maximum",
+                "Tamb": 25.0
+              },
+              "part_number": "SN74HC00",
+              "figure_type_needed": "",
+              "source_page": "data/pages/SN74HC00_page_4.png",
+              "extracted_limit": 6.0,
+              "confidence": 1.0,
+              "verified": null,
+              "verdict": "fail",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 6.36,
+              "design_margin": -0.06000000000000005,
+              "policy_bound": 4.800000000000001,
+              "reading_description": "In the Recommended Operating Conditions table (Section 6.3), the row for Supply voltage (VCC) lists a MAX value of 6 V.",
+              "figure_label": "Table 6. Recommended Operating Conditions",
+              "figure_bbox": [
+                0.55,
+                0.75,
+                0.6,
+                0.77
+              ],
+              "page_number": 4,
+              "score": 11.7588595030993,
+              "verification_reason": "",
+              "suggested_fix": "Adjust supply voltage to at most 4.8 V under the stated conditions."
+            }
+          ],
+          "violations": [
+            {
+              "id": "1",
+              "parameter": "supply_voltage",
+              "value": 6.36,
+              "unit": "V",
+              "operating_conditions": {
+                "temperature": 25.0,
+                "limiting_mode": "recommended maximum",
+                "Tamb": 25.0
+              },
+              "part_number": "SN74HC00",
+              "figure_type_needed": "",
+              "source_page": "data/pages/SN74HC00_page_4.png",
+              "extracted_limit": 6.0,
+              "confidence": 1.0,
+              "verified": null,
+              "verdict": "fail",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 6.36,
+              "design_margin": -0.06000000000000005,
+              "policy_bound": 4.800000000000001,
+              "reading_description": "In the Recommended Operating Conditions table (Section 6.3), the row for Supply voltage (VCC) lists a MAX value of 6 V.",
+              "figure_label": "Table 6. Recommended Operating Conditions",
+              "figure_bbox": [
+                0.55,
+                0.75,
+                0.6,
+                0.77
+              ],
+              "page_number": 4,
+              "score": 11.7588595030993,
+              "verification_reason": "",
+              "suggested_fix": "Adjust supply voltage to at most 4.8 V under the stated conditions."
+            }
+          ],
+          "unresolvable": [],
+          "design_margins": {
+            "1": -0.06000000000000005
+          },
+          "derived_quantities": {},
+          "verification_events": [],
+          "issues": [],
+          "iterations": 0,
+          "derating_factor": 0.8,
+          "usage": {
+            "prompt_tokens": 2748,
+            "completion_tokens": 295,
+            "total_tokens": 3043,
+            "api_calls": 3,
+            "responses_with_usage": 2
+          }
+        }
+      },
+      {
+        "spec_id": "06-13",
+        "seconds": 32.28935939999974,
+        "report": {
+          "overall": "INCONCLUSIVE",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "collector_emitter_voltage",
+              "value": 39.0,
+              "unit": "V",
+              "operating_conditions": {
+                "base_state": "open",
+                "temperature": 25.0,
+                "Tamb": 25.0
+              },
+              "part_number": "BC547",
+              "figure_type_needed": "",
+              "source_page": "data/pages/BC547_page_2.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": null,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 39.0,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The provided image contains the 'ELECTRICAL CHARACTERISTICS' table and 'hFE CLASSIFICATION' table, but does not contain the 'Maximum Ratings' table or any figure (such as a Safe Operating Area graph) that specifies the maximum collector-emitter voltage (VCEO or VCBO).",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 2,
+              "score": 8.073603226116553,
+              "verification_reason": "",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "violations": [],
+          "unresolvable": [
+            {
+              "id": "1",
+              "parameter": "collector_emitter_voltage",
+              "value": 39.0,
+              "unit": "V",
+              "operating_conditions": {
+                "base_state": "open",
+                "temperature": 25.0,
+                "Tamb": 25.0
+              },
+              "part_number": "BC547",
+              "figure_type_needed": "",
+              "source_page": "data/pages/BC547_page_2.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": null,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 39.0,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The provided image contains the 'ELECTRICAL CHARACTERISTICS' table and 'hFE CLASSIFICATION' table, but does not contain the 'Maximum Ratings' table or any figure (such as a Safe Operating Area graph) that specifies the maximum collector-emitter voltage (VCEO or VCBO).",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 2,
+              "score": 8.073603226116553,
+              "verification_reason": "",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "design_margins": {},
+          "derived_quantities": {},
+          "verification_events": [],
+          "issues": [],
+          "iterations": 0,
+          "derating_factor": 0.8,
+          "usage": {
+            "prompt_tokens": 2743,
+            "completion_tokens": 274,
+            "total_tokens": 3017,
+            "api_calls": 4,
+            "responses_with_usage": 2
+          }
+        }
+      },
+      {
+        "spec_id": "07-06",
+        "seconds": 32.648658400001295,
+        "report": {
+          "overall": "INCONCLUSIVE",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "supply_voltage",
+              "value": 14.52,
+              "unit": "V",
+              "operating_conditions": {
+                "temperature": 25.0,
+                "supply_mode": "symmetric",
+                "limiting_mode": "recommended maximum",
+                "Tamb": 25.0
+              },
+              "part_number": "LM741",
+              "figure_type_needed": "",
+              "source_page": "data/pages/LM741_page_6.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": null,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 14.52,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The provided image contains 'Electrical Characteristics' tables (sections 6.6 and 6.7) which list parameters like output voltage swing and power consumption at specific supply voltages (e.g., Vs = ±20 V, Vs = ±15 V). However, the image does not contain a 'Recommended Operating Conditions' table or a specific row defining the maximum rated supply voltage limit (typically 30V or 32V for LM741). The footnote mentions a range of -55°C to +125°C but does not explicitly state the max supply voltage bound in a dedicated rating table.",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 6,
+              "score": 13.09516808714991,
+              "verification_reason": "",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "violations": [],
+          "unresolvable": [
+            {
+              "id": "1",
+              "parameter": "supply_voltage",
+              "value": 14.52,
+              "unit": "V",
+              "operating_conditions": {
+                "temperature": 25.0,
+                "supply_mode": "symmetric",
+                "limiting_mode": "recommended maximum",
+                "Tamb": 25.0
+              },
+              "part_number": "LM741",
+              "figure_type_needed": "",
+              "source_page": "data/pages/LM741_page_6.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": null,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 14.52,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The provided image contains 'Electrical Characteristics' tables (sections 6.6 and 6.7) which list parameters like output voltage swing and power consumption at specific supply voltages (e.g., Vs = ±20 V, Vs = ±15 V). However, the image does not contain a 'Recommended Operating Conditions' table or a specific row defining the maximum rated supply voltage limit (typically 30V or 32V for LM741). The footnote mentions a range of -55°C to +125°C but does not explicitly state the max supply voltage bound in a dedicated rating table.",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 6,
+              "score": 13.09516808714991,
+              "verification_reason": "",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "design_margins": {},
+          "derived_quantities": {},
+          "verification_events": [],
+          "issues": [],
+          "iterations": 0,
+          "derating_factor": 0.8,
+          "usage": {
+            "prompt_tokens": 2753,
+            "completion_tokens": 354,
+            "total_tokens": 3107,
+            "api_calls": 5,
+            "responses_with_usage": 2
+          }
+        }
+      },
+      {
+        "spec_id": "04-15",
+        "seconds": 32.55551589999959,
+        "report": {
+          "overall": "INCONCLUSIVE",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "max_power",
+              "value": 58.3,
+              "unit": "W",
+              "operating_conditions": {
+                "Vds": 10.0,
+                "Tamb": 25.0,
+                "mode": "pulsed"
+              },
+              "part_number": "IRF540N",
+              "figure_type_needed": "",
+              "source_page": "data/pages/IRF540N_page_2.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": null,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [],
+              "design_value": 58.3,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The provided image contains only the electrical characteristics tables (Static, Dynamic, Diode) for the IRF540NPbF. It does not contain the Maximum Ratings table or the Safe Operating Area (SOA) figure required to determine the maximum power dissipation (max_power).",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 2,
+              "score": 10.935867303927935,
+              "verification_reason": "",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "violations": [],
+          "unresolvable": [
+            {
+              "id": "1",
+              "parameter": "max_power",
+              "value": 58.3,
+              "unit": "W",
+              "operating_conditions": {
+                "Vds": 10.0,
+                "Tamb": 25.0,
+                "mode": "pulsed"
+              },
+              "part_number": "IRF540N",
+              "figure_type_needed": "",
+              "source_page": "data/pages/IRF540N_page_2.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": null,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [],
+              "design_value": 58.3,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The provided image contains only the electrical characteristics tables (Static, Dynamic, Diode) for the IRF540NPbF. It does not contain the Maximum Ratings table or the Safe Operating Area (SOA) figure required to determine the maximum power dissipation (max_power).",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 2,
+              "score": 10.935867303927935,
+              "verification_reason": "",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "design_margins": {},
+          "derived_quantities": {},
+          "verification_events": [],
+          "issues": [],
+          "iterations": 0,
+          "derating_factor": 0.8,
+          "usage": {
+            "prompt_tokens": 2763,
+            "completion_tokens": 304,
+            "total_tokens": 3067,
+            "api_calls": 4,
+            "responses_with_usage": 2
+          }
+        }
+      },
+      {
+        "spec_id": "06-06",
+        "seconds": 1.6699112999995123,
+        "report": {
+          "overall": "INCONCLUSIVE",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "collector_emitter_voltage",
+              "value": 29.7,
+              "unit": "V",
+              "operating_conditions": {
+                "base": "open",
+                "temperature": 25.0,
+                "Tamb": 25.0
+              },
+              "part_number": "BC547",
+              "figure_type_needed": "",
+              "source_page": "data/pages/BC547_page_2.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": null,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 29.7,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The provided image contains the 'ELECTRICAL CHARACTERISTICS' table and 'hFE CLASSIFICATION' table, but does not contain the 'Absolute Maximum Ratings' table or any figure specifying the maximum collector-emitter voltage (VCEO or VCBO).",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 2,
+              "score": 8.073603226116553,
+              "verification_reason": "",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "violations": [],
+          "unresolvable": [
+            {
+              "id": "1",
+              "parameter": "collector_emitter_voltage",
+              "value": 29.7,
+              "unit": "V",
+              "operating_conditions": {
+                "base": "open",
+                "temperature": 25.0,
+                "Tamb": 25.0
+              },
+              "part_number": "BC547",
+              "figure_type_needed": "",
+              "source_page": "data/pages/BC547_page_2.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": null,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 29.7,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The provided image contains the 'ELECTRICAL CHARACTERISTICS' table and 'hFE CLASSIFICATION' table, but does not contain the 'Absolute Maximum Ratings' table or any figure specifying the maximum collector-emitter voltage (VCEO or VCBO).",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 2,
+              "score": 8.073603226116553,
+              "verification_reason": "",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "design_margins": {},
+          "derived_quantities": {},
+          "verification_events": [],
+          "issues": [],
+          "iterations": 0,
+          "derating_factor": 0.8,
+          "usage": {
+            "prompt_tokens": 2744,
+            "completion_tokens": 271,
+            "total_tokens": 3015,
+            "api_calls": 2,
+            "responses_with_usage": 2
+          }
+        }
+      },
+      {
+        "spec_id": "08-15",
+        "seconds": 26.435826000000816,
+        "report": {
+          "overall": "INCONCLUSIVE",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "supply_voltage",
+              "value": null,
+              "unit": "V",
+              "operating_conditions": {
+                "pulse_duration": 1e-08,
+                "temperature": 25.0,
+                "evidence_preference": "figure",
+                "Tamb": 25.0
+              },
+              "part_number": "LM358",
+              "figure_type_needed": "",
+              "source_page": "data/pages/LM358_page_22.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": null,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": null,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The provided image contains only 'Typical Characteristics' graphs (Figures 5-39 to 5-44). It does not contain the 'Recommended Operating Conditions' table or any Absolute Maximum Ratings table required to determine the rated maximum supply voltage. The figures show typical performance (e.g., supply current, voltage gain) but do not specify the maximum rated voltage limit.",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 22,
+              "score": 14.174295757224073,
+              "verification_reason": "",
+              "additional_information": "Provide a numeric design value and its operating conditions."
+            }
+          ],
+          "violations": [],
+          "unresolvable": [
+            {
+              "id": "1",
+              "parameter": "supply_voltage",
+              "value": null,
+              "unit": "V",
+              "operating_conditions": {
+                "pulse_duration": 1e-08,
+                "temperature": 25.0,
+                "evidence_preference": "figure",
+                "Tamb": 25.0
+              },
+              "part_number": "LM358",
+              "figure_type_needed": "",
+              "source_page": "data/pages/LM358_page_22.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": null,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": null,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The provided image contains only 'Typical Characteristics' graphs (Figures 5-39 to 5-44). It does not contain the 'Recommended Operating Conditions' table or any Absolute Maximum Ratings table required to determine the rated maximum supply voltage. The figures show typical performance (e.g., supply current, voltage gain) but do not specify the maximum rated voltage limit.",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 22,
+              "score": 14.174295757224073,
+              "verification_reason": "",
+              "additional_information": "Provide a numeric design value and its operating conditions."
+            }
+          ],
+          "design_margins": {},
+          "derived_quantities": {},
+          "verification_events": [],
+          "issues": [],
+          "iterations": 0,
+          "derating_factor": 0.8,
+          "usage": {
+            "prompt_tokens": 2759,
+            "completion_tokens": 313,
+            "total_tokens": 3072,
+            "api_calls": 4,
+            "responses_with_usage": 2
+          }
+        }
+      },
+      {
+        "spec_id": "10-01",
+        "seconds": 29.071513900000355,
+        "report": {
+          "overall": "INCONCLUSIVE",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "propagation_delay",
+              "value": 9.000000000000001e-09,
+              "unit": "s",
+              "operating_conditions": {
+                "Vcc": 4.5,
+                "temperature": 25.0,
+                "load_capacitance": 5e-11,
+                "Tamb": 25.0
+              },
+              "part_number": "SN74HC00",
+              "figure_type_needed": "",
+              "source_page": "data/pages/SN74HC00_page_6.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": null,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 9.000000000000001e-09,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The requested operating conditions (Vcc=4.5V, load_capacitance=50pF) do not match the available data. The 'Switching Characteristics - Commercial (74xx)' table (Section 6.7) provides data for Vcc=4.5V but only at 25°C (MAX 18 ns) and -40°C to 85°C (MAX 23 ns), without specifying load capacitance. The 'Switching Characteristics - Military (54xx)' table (Section 6.8) provides data for Vcc=4.5V at 25°C (MAX 18 ns) and -55°C to 125°C (MAX 27 ns), but also lacks load capacitance specifications. The 'Electrical Characteristics - Military (54xx)' table (Section 6.6) does not list propagation delay. No figure is present to interpolate for the specific load capacitance.",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 6,
+              "score": 19.50014637741285,
+              "verification_reason": "",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "violations": [],
+          "unresolvable": [
+            {
+              "id": "1",
+              "parameter": "propagation_delay",
+              "value": 9.000000000000001e-09,
+              "unit": "s",
+              "operating_conditions": {
+                "Vcc": 4.5,
+                "temperature": 25.0,
+                "load_capacitance": 5e-11,
+                "Tamb": 25.0
+              },
+              "part_number": "SN74HC00",
+              "figure_type_needed": "",
+              "source_page": "data/pages/SN74HC00_page_6.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": null,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 9.000000000000001e-09,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The requested operating conditions (Vcc=4.5V, load_capacitance=50pF) do not match the available data. The 'Switching Characteristics - Commercial (74xx)' table (Section 6.7) provides data for Vcc=4.5V but only at 25°C (MAX 18 ns) and -40°C to 85°C (MAX 23 ns), without specifying load capacitance. The 'Switching Characteristics - Military (54xx)' table (Section 6.8) provides data for Vcc=4.5V at 25°C (MAX 18 ns) and -55°C to 125°C (MAX 27 ns), but also lacks load capacitance specifications. The 'Electrical Characteristics - Military (54xx)' table (Section 6.6) does not list propagation delay. No figure is present to interpolate for the specific load capacitance.",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 6,
+              "score": 19.50014637741285,
+              "verification_reason": "",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "design_margins": {},
+          "derived_quantities": {},
+          "verification_events": [],
+          "issues": [],
+          "iterations": 0,
+          "derating_factor": 0.8,
+          "usage": {
+            "prompt_tokens": 2783,
+            "completion_tokens": 470,
+            "total_tokens": 3253,
+            "api_calls": 4,
+            "responses_with_usage": 2
+          }
+        }
+      },
+      {
+        "spec_id": "04-06",
+        "seconds": 28.404958400000396,
+        "report": {
+          "overall": "INCONCLUSIVE",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "max_power",
+              "value": 72.6,
+              "unit": "W",
+              "operating_conditions": {
+                "Vds": 10.0,
+                "pulse_duration": 0.01,
+                "Tamb": 25.0,
+                "evidence_preference": "figure"
+              },
+              "part_number": "IRF540N",
+              "figure_type_needed": "",
+              "source_page": "data/pages/IRF540N_page_2.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": null,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [],
+              "design_value": 72.6,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The provided image contains only the electrical characteristics tables (Static, Dynamic, Diode) for the IRF540NPbF. It does not contain the Safe Operating Area (SOA) figure or any graph required to determine the maximum power dissipation for the specified conditions (Vds=10V, pulse_duration=0.01s).",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 2,
+              "score": 14.030756090099903,
+              "verification_reason": "",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "violations": [],
+          "unresolvable": [
+            {
+              "id": "1",
+              "parameter": "max_power",
+              "value": 72.6,
+              "unit": "W",
+              "operating_conditions": {
+                "Vds": 10.0,
+                "pulse_duration": 0.01,
+                "Tamb": 25.0,
+                "evidence_preference": "figure"
+              },
+              "part_number": "IRF540N",
+              "figure_type_needed": "",
+              "source_page": "data/pages/IRF540N_page_2.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": null,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [],
+              "design_value": 72.6,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The provided image contains only the electrical characteristics tables (Static, Dynamic, Diode) for the IRF540NPbF. It does not contain the Safe Operating Area (SOA) figure or any graph required to determine the maximum power dissipation for the specified conditions (Vds=10V, pulse_duration=0.01s).",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 2,
+              "score": 14.030756090099903,
+              "verification_reason": "",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "design_margins": {},
+          "derived_quantities": {},
+          "verification_events": [],
+          "issues": [],
+          "iterations": 0,
+          "derating_factor": 0.8,
+          "usage": {
+            "prompt_tokens": 2773,
+            "completion_tokens": 347,
+            "total_tokens": 3120,
+            "api_calls": 4,
+            "responses_with_usage": 2
+          }
+        }
+      },
+      {
+        "spec_id": "07-11",
+        "seconds": 28.537366000000475,
+        "report": {
+          "overall": "INCONCLUSIVE",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "supply_voltage",
+              "value": 24.64,
+              "unit": "V",
+              "operating_conditions": {
+                "temperature": 25.0,
+                "supply_mode": "symmetric",
+                "limiting_mode": "recommended maximum",
+                "Tamb": 25.0
+              },
+              "part_number": "LM741",
+              "figure_type_needed": "",
+              "source_page": "data/pages/LM741_page_6.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": null,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 24.64,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The provided image contains 'Electrical Characteristics' tables (sections 6.6 and 6.7) but does not contain a 'Recommended Operating Conditions' table or a figure explicitly stating the maximum rated supply voltage. While test conditions in the tables reference V_S = ±20 V or ±15 V, these are test parameters, not the rated maximum operating limits. The specific 'Recommended Operating Conditions' table required to determine the rated max supply voltage is not present in the image.",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 6,
+              "score": 13.09516808714991,
+              "verification_reason": "",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "violations": [],
+          "unresolvable": [
+            {
+              "id": "1",
+              "parameter": "supply_voltage",
+              "value": 24.64,
+              "unit": "V",
+              "operating_conditions": {
+                "temperature": 25.0,
+                "supply_mode": "symmetric",
+                "limiting_mode": "recommended maximum",
+                "Tamb": 25.0
+              },
+              "part_number": "LM741",
+              "figure_type_needed": "",
+              "source_page": "data/pages/LM741_page_6.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": null,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [
+                "Ambient temperature defaulted to 25 °C. Actual worst-case temperature is unspecified."
+              ],
+              "design_value": 24.64,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The provided image contains 'Electrical Characteristics' tables (sections 6.6 and 6.7) but does not contain a 'Recommended Operating Conditions' table or a figure explicitly stating the maximum rated supply voltage. While test conditions in the tables reference V_S = ±20 V or ±15 V, these are test parameters, not the rated maximum operating limits. The specific 'Recommended Operating Conditions' table required to determine the rated max supply voltage is not present in the image.",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 6,
+              "score": 13.09516808714991,
+              "verification_reason": "",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "design_margins": {},
+          "derived_quantities": {},
+          "verification_events": [],
+          "issues": [],
+          "iterations": 0,
+          "derating_factor": 0.8,
+          "usage": {
+            "prompt_tokens": 2753,
+            "completion_tokens": 324,
+            "total_tokens": 3077,
+            "api_calls": 4,
+            "responses_with_usage": 2
+          }
+        }
+      },
+      {
+        "spec_id": "02-15",
+        "seconds": 28.416132700000162,
+        "report": {
+          "overall": "INCONCLUSIVE",
+          "constraints": [
+            {
+              "id": "1",
+              "parameter": "max_drain_current",
+              "value": 10.123,
+              "unit": "A",
+              "operating_conditions": {
+                "Tamb": 125.0,
+                "Vgs": 10.0,
+                "evidence_preference": "figure"
+              },
+              "part_number": "IRF540N",
+              "figure_type_needed": "",
+              "source_page": "data/pages/IRF540N_page_1.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": null,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [],
+              "design_value": 10.123,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The requested evidence preference is 'figure', but the provided image contains only datasheet text, tables (Absolute Maximum Rating, Thermal Resistance), and pinout diagrams. No characteristic curves or graphs (e.g., SOA, transfer characteristics) are present in the image to read the maximum drain current at the specified conditions (Tamb=125°C, Vgs=10V).",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 1,
+              "score": 8.433395484937519,
+              "verification_reason": "",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "violations": [],
+          "unresolvable": [
+            {
+              "id": "1",
+              "parameter": "max_drain_current",
+              "value": 10.123,
+              "unit": "A",
+              "operating_conditions": {
+                "Tamb": 125.0,
+                "Vgs": 10.0,
+                "evidence_preference": "figure"
+              },
+              "part_number": "IRF540N",
+              "figure_type_needed": "",
+              "source_page": "data/pages/IRF540N_page_1.png",
+              "extracted_limit": null,
+              "confidence": 0.0,
+              "verified": null,
+              "verdict": "cannot_determine",
+              "comparison": "max",
+              "search_query": "",
+              "derived": false,
+              "auxiliary": false,
+              "assumption_notes": [],
+              "design_value": 10.123,
+              "design_margin": null,
+              "policy_bound": null,
+              "reading_description": "The requested evidence preference is 'figure', but the provided image contains only datasheet text, tables (Absolute Maximum Rating, Thermal Resistance), and pinout diagrams. No characteristic curves or graphs (e.g., SOA, transfer characteristics) are present in the image to read the maximum drain current at the specified conditions (Tamb=125°C, Vgs=10V).",
+              "figure_label": "",
+              "figure_bbox": null,
+              "page_number": 1,
+              "score": 8.433395484937519,
+              "verification_reason": "",
+              "additional_information": "Provide a readable rating for the exact part, package and operating conditions, including the temperature reference or pulse width where applicable."
+            }
+          ],
+          "design_margins": {},
+          "derived_quantities": {},
+          "verification_events": [],
+          "issues": [],
+          "iterations": 0,
+          "derating_factor": 0.8,
+          "usage": {
+            "prompt_tokens": 2771,
+            "completion_tokens": 330,
+            "total_tokens": 3101,
+            "api_calls": 4,
+            "responses_with_usage": 2
+          }
+        }
+      }
+    ]
+  },
+  "metrics": {
+    "multi_agent": {
+      "accuracy": 0.6,
+      "fail_precision": 1.0,
+      "fail_recall": 0.6666666666666666,
+      "fail_f1": 0.8,
+      "cannot_determine_rate": 0.6,
+      "hallucination_rate": null,
+      "perturbation_checks": 0,
+      "perturbation_unreadable": 1,
+      "mean_passing_margin": 0.34,
+      "total_constraints": 10,
+      "missing_constraints": 1,
+      "unmatched_predictions": 1,
+      "runtime_seconds": 847.3474257000034,
+      "api_tokens": 90768,
+      "api_calls": 95
+    },
+    "text_only_rag": {
+      "accuracy": 0.8,
+      "fail_precision": 1.0,
+      "fail_recall": 1.0,
+      "fail_f1": 1.0,
+      "cannot_determine_rate": 0.4,
+      "hallucination_rate": null,
+      "perturbation_checks": 0,
+      "perturbation_unreadable": 0,
+      "mean_passing_margin": 0.4295652173913043,
+      "total_constraints": 10,
+      "missing_constraints": 1,
+      "unmatched_predictions": 1,
+      "runtime_seconds": 200.0460159000013,
+      "api_tokens": 26603,
+      "api_calls": 38
+    },
+    "single_vlm": {
+      "accuracy": 0.3,
+      "fail_precision": 1.0,
+      "fail_recall": 0.3333333333333333,
+      "fail_f1": 0.5,
+      "cannot_determine_rate": 0.9,
+      "hallucination_rate": null,
+      "perturbation_checks": 0,
+      "perturbation_unreadable": 0,
+      "mean_passing_margin": null,
+      "total_constraints": 10,
+      "missing_constraints": 1,
+      "unmatched_predictions": 1,
+      "runtime_seconds": 264.39375900000414,
+      "api_tokens": 30872,
+      "api_calls": 38
+    }
+  },
+  "metrics_spec_count": 10
+}

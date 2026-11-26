@@ -1,0 +1,4 @@
+system,matched_designs,accuracy,fail_precision,fail_recall,fail_f1,cannot_determine_rate,hallucination_rate,perturbation_checks,perturbation_unreadable,mean_passing_margin,total_constraints,missing_constraints,unmatched_predictions,runtime_seconds,api_tokens,api_calls
+multi_agent,10,0.6,1.0,0.6666666666666666,0.8,0.6,,0,1,0.34,10,1,1,847.3474257000034,90768,95
+text_only_rag,10,0.8,1.0,1.0,1.0,0.4,,0,0,0.4295652173913043,10,1,1,200.0460159000013,26603,38
+single_vlm,10,0.3,1.0,0.3333333333333333,0.5,0.9,,0,0,,10,1,1,264.39375900000414,30872,38
