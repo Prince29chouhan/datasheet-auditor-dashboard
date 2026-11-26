@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Datasheet Auditor</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@stlite/browser@1.12.3/build/stlite.css"></head>
+<body style="margin:0"><div id="root"><main style="max-width:960px;margin:15vh auto;padding:24px;font:18px system-ui;color:#14373a"><h1>Datasheet Auditor</h1><p>Loading the interactive benchmark and its 30 saved audit reports…</p></main></div>
+<script type="module">
+import {mount} from "https://cdn.jsdelivr.net/npm/@stlite/browser@1.12.3/build/stlite.js";
+mount({entrypoint:"streamlit_app.py",archives:[{url:new URL("app.zip",document.baseURI).href,format:"zip"}],streamlitConfig:{"theme.primaryColor":"#08776e","browser.gatherUsageStats":false}},document.getElementById("root"));
+</script></body></html>
